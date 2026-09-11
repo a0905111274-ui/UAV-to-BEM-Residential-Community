@@ -35,6 +35,10 @@ The household questionnaire data and measured electricity consumption data are n
 These data were only used for validation purposes in this study.
 
 ## Data Access Request
+Anyone can access to the core files through the following link
+通过网盘分享的文件：Electricity Consumption Estimation Method for Residential Communities Based on UAV Oblique Photogrammetry and Deep Learning
+链接: https://pan.baidu.com/s/1ma7N-bdchT7T-oSOIPZYsA?pwd=qatu 提取码: qatu 
+--来自百度网盘超级会员v8的分享
 
 Researchers interested in accessing the complete research materials may contact:
 
