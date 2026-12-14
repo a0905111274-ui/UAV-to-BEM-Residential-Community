@@ -1,48 +1,38 @@
 # UAV-to-BEM-Residential-Community
 
-This repository provides supplementary materials for the study:
+This repository provides supplementary reproducibility materials for the study:
 
-**UAV-Based Semantic Envelope Reconstruction and Building Energy Modelling for Existing Residential Communities**
+**From UAV Oblique Imagery to Residential Energy Models: UAV-Based 3D Reconstruction and Deep Learning-Based Point Cloud Segmentation**
 
-This project presents a UAV-to-BEM workflow integrating UAV oblique photogrammetry, point cloud semantic segmentation, BIM reconstruction, and building energy simulation for existing residential communities.
+This project presents a UAV-to-BEM workflow integrating UAV oblique photogrammetry, point cloud semantic segmentation (Point Transformer V3), rule-based parametric BIM reconstruction, and EnergyPlus building energy simulation for existing residential communities.
 
 ## Workflow Overview
 
-The proposed workflow includes:
+The workflow includes:
 
-- UAV image-based point cloud reconstruction;
-- Point cloud semantic segmentation of energy-relevant envelope components, including walls, windows, roofs, and clutter;
-- BIM reconstruction based on semantic point cloud information;
-- BIM-to-BEM conversion and EnergyPlus-based energy simulation;
-- Community-scale electricity estimation.
+- UAV oblique photogrammetry for dense RGB point cloud reconstruction;
+- Mixed-domain point cloud semantic segmentation of energy-relevant envelope components (wall, window, roof, and clutter);
+- Rule-based parametric BIM reconstruction from segmented point clouds;
+- Automated BIM-to-BEM conversion (Rhino.Inside.Revit / Honeybee) and EnergyPlus simulation;
+- Community-scale annual electricity and EUI estimation.
 
 ## Available Materials
 
-The following materials can be provided upon reasonable request:
+Core research materials (including point clouds, semantic annotations, training configurations, trained model checkpoints, reconstruction scripts, parametric BIM models, and BEM/EnergyPlus files) can be accessed via the cloud archive below:
 
-- Original UAV imagery;
-- Reconstructed point clouds;
-- Semantic annotation files;
-- BIM models;
-- Point cloud processing scripts;
-- Model configuration files;
-- Trained model weights.
+- **Baidu Netdisk Archive**: [https://pan.baidu.com/s/1ma7N-bdchT7T-oSOIPZYsA?pwd=qatu](https://pan.baidu.com/s/1ma7N-bdchT7T-oSOIPZYsA?pwd=qatu)
+- **Extraction Code**: `qatu`
+
+*(Note: Dataset folders correspond to the eight study scenes listed in Table 2 of the manuscript.)*
 
 ## Restricted Materials
 
-The household questionnaire data and measured electricity consumption data are not publicly released because they contain information related to individual residents and community-level energy records.
-
-These data were only used for validation purposes in this study.
+Raw individual household questionnaire responses are not publicly released to protect resident privacy; aggregated bill-interval frequency distributions used to construct the community electricity benchmarks are provided in Appendix B of the manuscript.
 
 ## Data Access Request
-Anyone can access to the core files through the following link
-通过网盘分享的文件：Electricity Consumption Estimation Method for Residential Communities Based on UAV Oblique Photogrammetry and Deep Learning
-链接: https://pan.baidu.com/s/1ma7N-bdchT7T-oSOIPZYsA?pwd=qatu 提取码: qatu 
---来自百度网盘超级会员v8的分享
 
-Researchers interested in accessing the complete research materials may contact:
+Researchers outside Mainland China who require an alternative download mirror or have questions regarding the materials may contact:
 
-Email: 975331330@qq.com
+- Email: 975331330@qq.com
 
-Please include the research purpose and intended use of the materials. After confirming the intended academic use, the relevant files can be shared.
-
+Please briefly state your affiliation and intended academic use.
