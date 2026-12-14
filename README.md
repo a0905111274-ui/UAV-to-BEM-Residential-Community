@@ -1,4 +1,4 @@
-# UAV-to-BEM Residential Community
+# UAV-to-BEM Residential Community Dataset
 
 This repository provides supplementary reproducibility materials for the study:
 
