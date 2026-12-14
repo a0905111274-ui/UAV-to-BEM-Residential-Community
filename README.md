@@ -23,7 +23,6 @@ Core research materials (including point clouds, semantic annotations, training 
 - **Baidu Netdisk Archive**: [https://pan.baidu.com/s/1ma7N-bdchT7T-oSOIPZYsA?pwd=qatu](https://pan.baidu.com/s/1ma7N-bdchT7T-oSOIPZYsA?pwd=qatu)
 - **Extraction Code**: `qatu`
 
-*(Note: Dataset folders correspond to the eight study scenes listed in Table 2 of the manuscript.)*
 
 ## Restricted Materials
 
